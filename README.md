@@ -1,2 +1,3 @@
-# ravago_website
-revamped website of ravago
+# RERI Website
+
+Revamped Website of Ravago
