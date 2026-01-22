@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "Okada Glass Replacement",
+    "img": "assets/img/pexels-pixabay-532079.jpg"
+  },
+  {
+    "id": 2,
+    "name": "LRT Extension",
+    "img": "assets/img/mmexport1727219736007.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Ilocos Windmill",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 4,
+    "name": "Boracay Beach",
+    "img": "assets/img/3.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Cebu Beach",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 6,
+    "name": "Palawan Beach",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 7,
+    "name": "Davao Beach",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 8,
+    "name": "Bohol Beach",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 9,
+    "name": "Banaue Rice Terraces",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 10,
+    "name": "Mayon Volcano",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 11,
+    "name": "Chocolate Hills",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 12,
+    "name": "Taal Volcano",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 13,
+    "name": "Pagsanjan Falls",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 14,
+    "name": "Hinulugang Taktak",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 15,
+    "name": "Taal Basilica",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 16,
+    "name": "San Agustin Church",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 17,
+    "name": "Manila Cathedral",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 18,
+    "name": "Fort Santiago",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 19,
+    "name": "Intramuros",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 20,
+    "name": "Rizal Park",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 21,
+    "name": "Makati CBD",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 22,
+    "name": "BGC",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 23,
+    "name": "Ortigas CBD",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 24,
+    "name": "Quezon City",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 25,
+    "name": "Mandaluyong",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 26,
+    "name": "Pasig",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 27,
+    "name": "Marikina",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 28,
+    "name": "San Juan",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 29,
+    "name": "Makati",
+    "img": "assets/img/IMG_1940.JPG"
+  },
+  {
+    "id": 30,
+    "name": "Manila",
+    "img": "assets/img/IMG_1940.JPG"
+  }
+]

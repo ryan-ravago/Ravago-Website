@@ -1,0 +1,5 @@
+/assets/vid
+/assets/img
+.env*
+/node_modules
+/vendor
